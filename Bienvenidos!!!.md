@@ -1,4 +1,4 @@
-**# Bienvenidos a la Wiki del Proyecto "Fondografia Mobile app"**
+# # # # **# Bienvenidos a la Wiki del Proyecto "Fondografia Mobile app"**
 
 ***
 
