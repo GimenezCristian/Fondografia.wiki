@@ -1,7 +1,7 @@
 ### ** Bienvenidos a la Wiki del Proyecto "Fondografia Mobile app"**
 ***
 
-## ** Estimados colaboradores y visitantes:**
+##  Estimados colaboradores y visitantes:
 
 Bienvenidos a la Wiki oficial del proyecto "Fondografia - Aplicación Móvil", en la cual presentaremos y documentaremos todos los aspectos relacionados con dicha aplicación móvil.
 
